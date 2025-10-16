@@ -1,0 +1,2 @@
+# GUI
+wxPython>=4.2.0
